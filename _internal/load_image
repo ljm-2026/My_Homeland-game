@@ -1,0 +1,102 @@
+image0 = load_image(file='草块.png')
+image1 = load_image(file='土块.png')
+image2 = load_image(file='木板.PNG')
+image3 = load_image(file='木板2.png')
+image4 = load_image(file='斜板1.png')
+image4_2=load_image(file='斜板1.png')
+image5 = load_image(file='斜板2.png')
+image5_2=load_image(file='斜板2.png')
+image6 = load_image(file='柱子1.png')
+image7_颜=load_image(file='牌子_颜.png')
+image7_色=load_image(file='牌子_色.png')
+image7_村=load_image(file='牌子_村.png')
+image8_1= load_image(file='书架1.png')
+image9_1=[load_image(file='床(左)1.png'),
+          load_image(file='床(右)1.png')]
+image10 = load_image(file='电脑1.png')
+image11 = load_image(file='杂草4.png')
+image12 = load_image(file='大棚(0).png')
+image13 = load_image(file='大棚(1).png')
+image14 = load_image(file='大棚(2).png')
+image15 = load_image(file='柜台1.png')
+image16_1=load_image(file='小黄商店牌子1.png')
+image17 = load_image(file='旗杆1.png')
+image18_颜=load_image(file='旗帜_颜1.png')
+image18_色=load_image(file='旗帜_色1.png')
+image18_村=load_image(file='旗帜_村1.png')
+image19 = load_image(file='ARC小旗子.png')
+image20 = load_image(file='五星红旗小旗子.png')
+image21 = load_image(file='仙人掌(1).png')
+image22 = load_image(file='五星红旗_广场庆祝.png')
+image23 = load_image(file='ARC国旗_广场庆祝.png')
+image22_祝=load_image(file='国旗_广场庆祝_祝.png')
+image23_大=load_image(file='国旗_广场庆祝_大.png')
+image22_家=load_image(file='国旗_广场庆祝_家.png')
+image23_国=load_image(file='国旗_广场庆祝_国.png')
+image22_庆=load_image(file='国旗_广场庆祝_庆.png')
+image23_节=load_image(file='国旗_广场庆祝_节.png')
+image22_快=load_image(file='国旗_广场庆祝_快.png')
+image23_乐=load_image(file='国旗_广场庆祝_乐.png')
+image24 = [load_image(file='小粉家-粉色城墙(左).png'),
+           load_image(file='小粉家-粉色城墙(右).png')]
+image25 = load_image(file='小粉家-粉色城墙.png')
+image26 = [load_image(file=f'水({i}).PNG') for i in range(1,6)]
+image27 = [load_image(file=f'吊桥{i}.png') for i in range(1,4)]
+image28 = [load_image(file=f'向{i}箭头.png') for i in "左右上下"]
+image29 = [load_image(file=f'小粉家-粉色阶梯{i}.png')for i in range(1,3)]
+image30 = [load_image(file=f'小粉家-地毯1-{i}.png')for i in "红粉"]
+image31 = load_image(file='小蓝警帽.png')
+image32 = load_image(file='警察局墙砖1.png')
+image33 = load_image(file='警察局墙砖2.png')
+image34 = [load_image(file=f'警察局墙砖2_{i}.png')for i in "警察局"]
+image35 = load_image(file='ARC人物书架.png')
+image36 =[load_image(file=f'警察局的一个椅子({i}).png') for i in [1]]
+image37 =[load_image(file=f'警察局电脑桌{i}.png')for i in [1]]
+image38 =[load_image(file=f'警察局电脑{i}.png')for i in [1]]
+image39_1 =[load_image(file=f'山花原野-小花{i}.png')for i in [1,6]]
+image39_2 =[load_image(file=f'山花原野-小花{i}.png')for i in [2,3,4,5]]
+image40 = load_image(file='小可爱家-草垛.png')
+image41 = load_image(file='小可爱家-吊灯.png')
+image42 =[load_image(file=f'小可爱家-{i}大棚.png') for i in "左右中"]
+image43 =[load_image(file=f'新年红灯笼{i}.png') for i in "12"]
+image44 =[load_image(file=f'孔明灯{i}.png') for i in "1"]
+image45 =load_image(file='小黄柜台-过年帽.png')
+image46 =[load_image(file=f'我的家园-桂花树1\桂花树{i}.png') for i in range(1,16)]
+image47 =load_image(file='柜台2.png')
+image48 =load_image(file='鞭炮(1).png')
+image49 =load_image(file='爆炸1.png')
+image50 =load_image(file='松树(1).png')
+image51 =[load_image(file=f'松树(1)-树叶{i}.png') for i in range(1,9)]
+image52 =[load_image(file=f'电梯{i}.png') for i in range(1,3)]
+image53 =load_image(file='简朴木制小吊灯.png')
+image54 =load_image(file='红砖.png')
+image55 =load_image(file='石头1.png')
+image56 =load_image(file='又又的宝箱-1.png')
+image57 =load_image(file='小麦(1).png')
+image58 =[load_image(file='工作台_未激活.png'),load_image(file='工作台_已激活.png')]
+image59=load_image(file='又又家-桌子.png')
+image60=load_image(file='又又家-凳子.png')
+image61=load_image(file='耕地.png')
+image62=load_image(file='芽1.png')
+image63=load_image(file='又又家-门1_上.png')
+image64=load_image(file='又又家-门1_下.png')
+image65 =[load_image(file='炉子-燃.png'),load_image(file='炉子-灭.png')]
+image66 =[load_image(file='瓜小雪小床-空.png'),load_image(file='瓜小雪小床-休息.png')]
+image67 =[load_image(file='帽休小屋-空.png'),load_image(file='帽休小屋-睡觉.png')]
+image68=load_image(file='下雪土块.png')
+image69=load_image(file='雪块.png')
+image70=load_image(file='水滴花.png')
+image71=load_image(file='芽2.png')
+image72=load_image(file='西瓜(1).png')
+image73=load_image(file='芽3.png')
+man2=load_image(file='小绿.png')
+man3=load_image(file='小器.png')
+man4=load_image(file='小粉.png')
+man5=load_image(file='小黄.png')
+man6=load_image(file='小蓝.png')
+spirit1=load_image(file='瓜小雪.png')
+spirit2=load_image(file='帽休.png')
+image15_man5=load_image(file='小黄柜台1.png')
+image47_man5=load_image(file='小黄柜台2.png')
+image17_image18=load_image(file='旗杆旗帜连接点1.png')
+image24_image27_1=load_image(file='小粉家-粉色城墙(左)_吊桥2.png')
